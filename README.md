@@ -6,17 +6,34 @@
   </picture>
 </a>
 
-## Three questions from my work
+Hi, I’m **Xinnan Li**. I work on growth at an AI startup. I studied economics, worked in audit, and used to run ads on Xiaohongshu.
 
-**[A user exported a spreadsheet and left. Did we lose them?](https://xinnan-li.pages.dev/#work/growth)**  
-I asked the researcher what happened next. It changed what I wanted to measure.
+**后来呢？** *What happened next?*
 
-**[Would you pay more for a lead?](https://xinnan-li.pages.dev/#work/roi)**  
-Choose which ad to fund, then see the simulated sales results.
+It’s my favorite question to ask when the data runs out.
 
-**[When should an AI agent stop and ask?](https://xinnan-li.pages.dev/#work/gewu)**  
-I rebuilt six seconds of my launch film in Remotion to show who makes the call.
+A researcher downloaded a spreadsheet from our AI workspace and left without making a chart. When we spoke, I learned the chart was already done. Our tool had cleaned up the data. They’d plotted it in the software they knew best.
+
+I went back to the team with [a different question](https://xinnan-li.pages.dev/#work/growth). How often did people use our output to finish a job somewhere else?
+
+## [Should I Boost?](https://github.com/xinnan-li/should-i-boost) · 广告费该不该加？
+
+Back when I ran ads, my report ended with a phone number. That’s where the sales team’s work began.
+
+One month, the cost per lead went up. So did our ROI. The sales team and I [traced paying customers back to the ads](https://xinnan-li.pages.dev/#work/roi) that brought them in. That changed which ads I kept running.
+
+I built this offline tool for the person who has to approve the budget. Paste a message from your ad buyer in Chinese. It calculates the proposed increase and suggests a question to ask before you say yes.
+
+**[贴上投手原话，算算账，看看怎么回。](https://github.com/xinnan-li/should-i-boost#readme)**
+
+## [Why I made the AI wait](https://xinnan-li.pages.dev/#work/gewu)
+
+The filename says group C. The spreadsheet says B. Which one should an AI agent trust?
+
+At 1:10 in a launch film I wrote in JavaScript and Canvas, the agent stops and asks the researcher. I rebuilt those six seconds in Remotion so you can see exactly when the researcher takes over.
 
 ---
+
+Off screen, I’m always up for tennis or a musical.
 
 [Portfolio](https://xinnan-li.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/xinnan-li-a7671a342/)
